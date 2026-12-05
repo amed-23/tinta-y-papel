@@ -5,20 +5,20 @@
 @layer pages {
 
   //Index
-  .home-poster {
+  .poster-main {
     container-type: inline-size;
-    container-name: home-poster;
+    container-name: poster-main;
     margin: 0 auto;
     padding: 2rem;
   }
 
-  @container home-poster (min-width: 48rem) {
-    .poster-hero {
+  @container poster-main (min-width: 48rem) {
+    .poster-background {
       min-block-size: 55vh;
     }
   }
 
-  .poster-hero {
+  .poster-background {
     padding: 1.5rem;
     background: variables.$uoc-corporate;
   }
@@ -53,17 +53,17 @@
   }
 
   @supports (display: grid) {
-    .home-poster {
+    .poster-main {
       display: grid;
       grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
       grid-template-areas:
-        "hero hero"
+        "background background"
         "copy details";
       gap: 1rem;
     }
 
-    .poster-hero {
-      grid-area: hero;
+    .poster-background {
+      grid-area: background;
       display: grid;
       grid-template-columns: 1.2fr 1fr;
       align-items: center;
@@ -79,15 +79,15 @@
     }
 
     @media (max-width: 48rem) {
-      .home-poster {
+      .poster-main {
         grid-template-columns: 1fr;
         grid-template-areas:
-          "hero"
+          "background"
           "copy"
           "details";
       }
 
-      .poster-hero {
+      .poster-background {
         grid-template-columns: 1fr;
       }
     }

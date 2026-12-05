@@ -5,7 +5,7 @@
 
     .site-footer {
         margin-top: 1.5rem;
-        font-size: functions.px2rem(12px);
+        font-size: functions.px2rem(16px);
         text-align: center;
 
         .site-logo {
@@ -41,13 +41,7 @@
 
 
 
-    .site-footer :where(ul li a, p a, a) {
-        text-decoration: none;
-
-    }
-
-    .header :where(p a) {
-        font-size: functions.double(variables.$font-size-default);
+    .site-footer :where(a) {
         text-decoration: none;
     }
 }

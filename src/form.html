@@ -1,10 +1,12 @@
 <!doctype html>
 
-<html>
+<html lang="es">
 
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Página de inscripción a las Jornadas literarias Tinta y papel." />
+  <meta name="keywords" content="jornadas, inscripción, literatura, ponencia" />
   <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
   <!-- do not remove this line! -->
   <title>Inscripción</title>
@@ -27,7 +29,7 @@
         implica aceptar la posibilidad de aparecer en las fotografías y grabaciones que se realicen durante las
         sesiones. ¡Reserva tu plaza y acompáñanos!</p>
 
-      <form>
+      <form name="registration" method="POST" data-netlify="true">
         <div class="mb-3">
           <div class="mb-3">
             <label for="Name" class="form-label">Nombre</label>
@@ -48,7 +50,7 @@
           <label class="form-check-label" for="Check">Acepto aparecer en las fotografías y grabaciones del evento con
             fines de difusión cultural y archivo. </label>
         </div>
-        <button type="submit" class="btn btn-primary">Registrarme</button>
+        <button type="submit" class="btn btn-primary confetti-btn">Registrarme</button>
       </form>
 
     </section>

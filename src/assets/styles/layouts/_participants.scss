@@ -6,33 +6,33 @@
   //Ponentes
   .speaker-grid {
     container-type: inline-size;
-    container-name: speakers
-  }
+    container-name: speakers;
 
-  .speaker-grid .speaker-grid__item {
-    flex: 0 1 100%;
-  }
-
-  .speaker-grid .speaker-grid__item >.card {
-    inline-size: 100%;
-    background-color: variables.$uoc-masterbrand;
-  }
-
-  @container speakers (min-width: 48rem) {
-
-    .speaker-grid .speaker-grid__item {
-      flex-basis: 28cqi;
+    .speaker-grid__item {
+      flex: 0 1 100%;
     }
-  }
 
-  .speaker-card__image {
-    object-fit: cover;
-    object-position: top;
-    
-  }
+    .speaker-grid__item>.card {
+      inline-size: 100%;
+      background-color: variables.$uoc-masterbrand;
+    }
 
-  .speaker-card__body {
-    color: variables.$uoc-corporate;
-    padding: functions.px2rem(8px);
+    @container speakers (min-width: 48rem) {
+
+      .speaker-grid__item {
+        flex-basis: 28cqi;
+      }
+    }
+
+    .speaker-card__image {
+      object-fit: cover;
+      object-position: top;
+
+    }
+
+    .speaker-card__body {
+      color: variables.$uoc-corporate;
+      padding: functions.px2rem(8px);
+    }
   }
 }

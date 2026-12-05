@@ -8,7 +8,7 @@
   @return $number * 3;
 }
 
-@function px2rem($value, $base: 16px) {
+@function px2rem($value, $base: 16px) {  //Función para convertir de px a rem
   @if math.unit($value) != "px" {
     @error "px-to-rem() requiere un valor en px.";
   }
