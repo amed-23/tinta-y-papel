@@ -1,0 +1,52 @@
+@use "../variables";
+@use "../functions";
+
+@layer components {
+
+    .site-footer {
+        margin-top: 1.5rem;
+        font-size: functions.px2rem(12px);
+        text-align: center;
+
+        .site-logo {
+            line-height: 2rem;
+            font-size: functions.double(variables.$font-size-default);
+        }
+    }
+
+
+
+    article:has(div img) {
+        text-align: justify;
+        box-shadow: 0 8px 20px 0 rgb(59, 34, 12);
+    }
+
+
+
+    .site-logo {
+        font-family: variables.$font-family-serif;
+        font-size: functions.triple(variables.$font-size-default);
+    }
+
+
+    dl {
+        padding: 1vh;
+
+        :is(dt) {
+            font-size: functions.double(variables.$font-size-default);
+            font-style: italic;
+        }
+    }
+
+
+
+    .site-footer :where(ul li a, p a, a) {
+        text-decoration: none;
+
+    }
+
+    .header :where(p a) {
+        font-size: functions.double(variables.$font-size-default);
+        text-decoration: none;
+    }
+}

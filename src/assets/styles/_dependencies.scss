@@ -1,0 +1,14 @@
+/**
+ * Import any npm dependencies in this file
+ * see commented examples below
+ */
+
+// @import "some-node-module";
+// @import "@some-company/some-node-module";
+
+@layer reset, vendor, base, components, pages;
+
+@layer vendor {
+  @import "bootstrap/scss/bootstrap";
+}
+@import "../../../node_modules/@fortawesome/fontawesome-free/css/all.min.css";

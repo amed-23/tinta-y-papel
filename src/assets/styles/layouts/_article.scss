@@ -1,0 +1,41 @@
+@use "../variables";
+@use "../functions";
+
+@layer pages {
+
+    //Article
+    .article-main {
+        container-type: inline-size;
+        container-name: article-main;
+
+        section:has(h1, h2) {
+            text-align: center;
+        }
+
+        :where(p, dd) {
+            text-align: justify;
+        }
+
+        section:has(> dl) {
+            padding: 2vw;
+            background-color: variables.$uoc-masterbrand;
+        }
+
+    }
+
+    .article-intro {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2vh;
+        margin-inline: 0;
+    }
+
+
+    @container article-main (min-width:48rem) {
+        .article-intro {
+            grid-template-columns: minmax(0, 28cqi) minmax(0, 68cqi);
+            gap: 2vw;
+        }
+    }
+
+}

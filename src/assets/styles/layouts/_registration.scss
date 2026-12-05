@@ -1,0 +1,36 @@
+@use "../variables";
+@use "../functions";
+
+@layer pages {
+
+    //Registration 
+
+    .registration-form {
+        container-type: inline-size;
+        container-name: registration-form;
+        margin-block-start: 2rem;
+
+        .btn-primary {
+            --bs-btn-color: #{variables.$uoc-corporate};
+            --bs-btn-bg: #{variables.$uoc-masterbrand};
+            --bs-btn-border-color: #{variables.$uoc-corporate};
+            --bs-btn-hover-color: #{variables.$uoc-masterbrand};
+            --bs-btn-hover-bg: #{variables.$uoc-corporate};
+            --bs-btn-hover-border-color: #{variables.$uoc-corporate};
+            --bs-btn-active-bg: #{variables.$uoc-corporate};
+            --bs-btn-active-border-color: #{variables.$uoc-bg};
+            --bs-btn-focus-shadow-rgb: 59, 34, 12;
+        }
+    }
+
+    @container registration-form (min-width: 48rem) {
+        form {
+            max-inline-size: 80cqi;
+            margin-inline: auto;
+            padding: 2vh 2vw;
+
+        }
+    }
+
+
+}

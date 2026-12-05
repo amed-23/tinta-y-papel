@@ -1,0 +1,38 @@
+@use "../variables";
+@use "../functions";
+
+@layer pages {
+
+  //Ponentes
+  .speaker-grid {
+    container-type: inline-size;
+    container-name: speakers
+  }
+
+  .speaker-grid .speaker-grid__item {
+    flex: 0 1 100%;
+  }
+
+  .speaker-grid .speaker-grid__item >.card {
+    inline-size: 100%;
+    background-color: variables.$uoc-masterbrand;
+  }
+
+  @container speakers (min-width: 48rem) {
+
+    .speaker-grid .speaker-grid__item {
+      flex-basis: 28cqi;
+    }
+  }
+
+  .speaker-card__image {
+    object-fit: cover;
+    object-position: top;
+    
+  }
+
+  .speaker-card__body {
+    color: variables.$uoc-corporate;
+    padding: functions.px2rem(8px);
+  }
+}

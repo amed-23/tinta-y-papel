@@ -1,0 +1,17 @@
+@use "sass:math";
+
+@function double($number) {  //Función para duplicar tamaño
+  @return $number + $number;
+}
+
+@function triple($number) {  //Función para triplicar tamaño
+  @return $number * 3;
+}
+
+@function px2rem($value, $base: 16px) {
+  @if math.unit($value) != "px" {
+    @error "px-to-rem() requiere un valor en px.";
+  }
+
+  @return math.div($value, $base) * 1rem;
+}

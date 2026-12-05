@@ -1,0 +1,95 @@
+@use "../variables";
+@use "../functions";
+
+
+@layer pages {
+
+  //Index
+  .home-poster {
+    container-type: inline-size;
+    container-name: home-poster;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+
+  @container home-poster (min-width: 48rem) {
+    .poster-hero {
+      min-block-size: 55vh;
+    }
+  }
+
+  .poster-hero {
+    padding: 1.5rem;
+    background: variables.$uoc-corporate;
+  }
+
+  .poster-image {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .poster-heading h1 {
+    font-size: clamp(3rem, 8vw, 7rem);
+    line-height: 0.95;
+    color: variables.$uoc-masterbrand;
+    font-family: variables.$font-family-serif;
+  }
+
+  .poster-heading h2 {
+    color: variables.$uoc-masterbrand;
+  }
+
+  .poster-copy h2,
+  .poster-copy p,
+  .poster-details p {
+    color: variables.$uoc-corporate;
+  }
+
+
+  .poster-copy,
+  .poster-details {
+    padding: 1.5rem;
+  }
+
+  @supports (display: grid) {
+    .home-poster {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+      grid-template-areas:
+        "hero hero"
+        "copy details";
+      gap: 1rem;
+    }
+
+    .poster-hero {
+      grid-area: hero;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .poster-copy {
+      grid-area: copy;
+    }
+
+    .poster-details {
+      grid-area: details;
+    }
+
+    @media (max-width: 48rem) {
+      .home-poster {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+          "hero"
+          "copy"
+          "details";
+      }
+
+      .poster-hero {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
+  <!-- do not remove this line! -->
+  <title>Inscripción</title>
+  <include src="./views/header.html"></include>
+</head>
+
+<body>
+  <div class="container-fluid">
+    <img src="/src/assets/images/sixteen-miles-out-Wt230q30TGk-unsplash.jpg" class="img-fluid opacity-50"
+      alt="Foto de portada - libro abierto">
+
+  </div>
+  <div class="container-md">
+    <section class = "registration-form">
+      <h1>Formulario de inscripción</h1>
+      <h2>Inscripción gratuita y condiciones de asistencia</h2>
+      <p>La asistencia a todas las sesiones de estas jornadas literarias es completamente gratuita, aunque el aforo es
+        limitado, por lo que es imprescindible inscribirse previamente completando este formulario. Asimismo, dado que
+        el encuentro será documentado gráficamente para su archivo y difusión cultural, la participación en el evento
+        implica aceptar la posibilidad de aparecer en las fotografías y grabaciones que se realicen durante las
+        sesiones. ¡Reserva tu plaza y acompáñanos!</p>
+
+      <form>
+        <div class="mb-3">
+          <div class="mb-3">
+            <label for="Name" class="form-label">Nombre</label>
+            <input type="name" class="form-control" id="Name">
+          </div>
+          <div class="mb-3">
+            <label for="Surname" class="form-label">Apellidos</label>
+            <input type="surname" class="form-control" id="Surname">
+          </div>
+          <label for="InputEmail" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="InputEmail" aria-describedby="emailHelp" required>
+          <div id="emailHelp" class="form-text">Recibirá la confirmación de inscripción a las jornadas por correo
+            electrónico, así como un QR de acceso al recinto.</div>
+        </div>
+
+        <div class="mb-3 form-check">
+          <input type="checkbox" class="form-check-input" id="Check" required>
+          <label class="form-check-label" for="Check">Acepto aparecer en las fotografías y grabaciones del evento con
+            fines de difusión cultural y archivo. </label>
+        </div>
+        <button type="submit" class="btn btn-primary">Registrarme</button>
+      </form>
+
+    </section>
+  </div>
+
+
+  <include src="./views/footer.html"></include>
+  <script type="module" src="./assets/scripts/main.js"></script>
+  <!-- do not remove this line! -->
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+@use "sass:color";
+@use "sass:math";
+
+$font-family-sans-serif:
+  Josefin Sans, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+  Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+$font-family-serif: Dancing Script, serif;
+
+$font-size-default: 1.2rem;
+
+$uoc-corporate: rgb(59, 34, 12);
+$uoc-masterbrand: rgb(234, 222, 215);
+$uoc-bg: color.scale($uoc-masterbrand, $lightness: 70%);
+
+
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px
+);
