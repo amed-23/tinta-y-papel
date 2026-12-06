@@ -25,10 +25,15 @@ AOS.init({
   duration: 1200
 });
 
-document.getElementById(".confetti-btn").addEventListener("click", () => {
+/*document.getElementById(".confetti-btn").addEventListener("click", () => {
     confetti({
       particleCount: 80,
       spread: 70,
       origin: { y: 0.6 },
     });
-  });
+  });*/
+
+if (new URLSearchParams(window.location.search).get("registered") === "1") {
+  confetti({ particleCount: 80, spread: 70, origin: { y: 0.6 } });
+  window.history.replaceState({}, document.title, window.location.pathname);
+}
