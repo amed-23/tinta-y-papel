@@ -10,16 +10,16 @@
 
         .site-logo {
             font-family: variables.$font-family-serif;
-            line-height: 2rem;
             font-size: functions.double(variables.$font-size-default);
+            line-height: 2rem;
         }
     }
 
 
 
     article:has(div img) {
-        text-align: justify;
         box-shadow: 0 8px 20px 0 rgb(59, 34, 12);
+        text-align: justify;
     }
 
 

@@ -46,7 +46,8 @@
     "sharp": "^0.33.5",
     "stylelint": "^17.16.0",
     "stylelint-config-recommended-scss": "^17.0.1",
-    "stylelint-scss": "^7.5.0"
+    "stylelint-scss": "^7.5.0", 
+    "stylelint-config-property-sort-order-smacss": "^11.2.0"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
